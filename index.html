@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOJINHA ZX | Especial de Carnaval</title>
+
+<style>
+:root{
+  --preto:#000;
+  --dourado:#d4af37;
+  --dourado2:#f5d76e;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--preto);
+  color:#fff;
+}
+
+/* TOPO */
+header{
+  background:#000;
+  border-bottom:2px solid var(--dourado);
+  padding:20px;
+  text-align:center;
+}
+header h1{
+  color:var(--dourado);
+  margin:0;
+  font-size:2.5em;
+}
+header p{
+  color:var(--dourado2);
+}
+
+/* MENU */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  background:#0b0b0b;
+  padding:10px;
+}
+nav a{
+  color:var(--dourado);
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{
+  color:var(--dourado2);
+}
+
+/* SEÇÕES */
+section{
+  padding:30px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.titulo{
+  color:var(--dourado);
+  border-left:5px solid var(--dourado);
+  padding-left:10px;
+  margin-bottom:20px;
+}
+
+/* AVISO */
+.aviso{
+  background:#111;
+  border:1px solid var(--dourado);
+  padding:15px;
+  margin-bottom:25px;
+}
+
+/* CONTAS */
+.contas{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#111;
+  border:1px solid #333;
+  border-radius:10px;
+  overflow:hidden;
+}
+.card img{
+  width:100%;
+}
+.card .info{
+  padding:15px;
+}
+.card h3{
+  color:var(--dourado2);
+}
+.preco{
+  color:var(--dourado);
+  font-size:1.5em;
+}
+.botao{
+  display:block;
+  text-align:center;
+  background:var(--dourado);
+  color:#000;
+  padding:12px;
+  margin-top:10px;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:5px;
+}
+.botao:hover{
+  background:var(--dourado2);
+}
+
+/* RODAPÉ */
+footer{
+  text-align:center;
+  padding:20px;
+  border-top:1px solid #333;
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LOJINHA ZX</h1>
+  <p>Especial de Carnaval – 70% de desconto</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#contas">Contas</a>
+  <a href="#seguranca">Segurança</a>
+  <a href="#comprar">Comprar</a>
+</nav>
+
+<section id="home">
+  <h2 class="titulo">🔥 MF VENDAS REAL</h2>
+  <div class="aviso">
+    Este é o <strong>SITE OFICIAL DA LOJINHA ZX</strong>.<br>
+    Cuidado com golpistas se passando por MF Vendas.
+  </div>
+</section>
+
+<section id="contas">
+  <h2 class="titulo">🎮 Contas Disponíveis</h2>
+
+  <div class="contas">
+
+    <div class="card">
+      <img src="conta1.jpg">
+      <div class="info">
+        <h3>Conta Free Fire Rara</h3>
+        <p>Itens exclusivos, ótima progressão.</p>
+        <div class="preco">R$129,99</div>
+        <a class="botao" href="LINK_KIRVANO">Comprar com Pix</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="conta2.jpg">
+      <div class="info">
+        <h3>Conta Free Fire Premium</h3>
+        <p>Skins raras e ótimo custo benefício.</p>
+        <div class="preco">R$99,99</div>
+        <a class="botao" href="LINK_KIRVANO">Comprar com Pix</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="conta3.jpg">
+      <div class="info">
+        <h3>Conta Free Fire Destaque</h3>
+        <p>Ideal para rankeadas.</p>
+        <div class="preco">R$79,99</div>
+        <a class="botao" href="LINK_KIRVANO">Comprar com Pix</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="conta4.jpg">
+      <div class="info">
+        <h3>Conta Free Fire Promo</h3>
+        <p>Conta barata e pronta pra jogar.</p>
+        <div class="preco">R$49,99</div>
+        <a class="botao" href="LINK_KIRVANO">Comprar com Pix</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="seguranca">
+  <h2 class="titulo">🔒 Segurança</h2>
+  <div class="aviso">
+    Após o pagamento confirmado, você receberá:<br>
+    <strong>E-mail + Senha + Código da conta</strong><br>
+    Entrega rápida e segura.
+  </div>
+</section>
+
+<section id="comprar">
+  <h2 class="titulo">💰 Pagamento</h2>
+  <div class="aviso">
+    Pagamento via <strong>Kirvano (Pix)</strong>.<br>
+    Compra segura e automática.
+  </div>
+</section>
+
+<footer>
+  © 2026 Lojinha ZX – MF Vendas Real
+</footer>
+
+</body>
+</html>
